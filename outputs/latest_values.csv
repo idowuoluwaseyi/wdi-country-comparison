@@ -1,0 +1,13 @@
+indicator,country,year,value
+gini_index,Nigeria,2022,33.9
+gini_index,Norway,2023,26.5
+gini_index,South Africa,2022,54.1
+gini_index,Sweden,2023,29.3
+homicide_rate,Nigeria,2023,15.7466808233499
+homicide_rate,Norway,2023,0.724747049690651
+homicide_rate,South Africa,2022,43.7202551331462
+homicide_rate,Sweden,2023,1.14675703743944
+unemployment_rate,Nigeria,2025,3.064
+unemployment_rate,Norway,2025,4.637
+unemployment_rate,South Africa,2025,32.391
+unemployment_rate,Sweden,2025,8.694

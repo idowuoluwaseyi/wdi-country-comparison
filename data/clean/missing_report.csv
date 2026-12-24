@@ -1,0 +1,13 @@
+country,indicator,years_available,years_missing,first_year,last_year
+Nigeria,gini_index,9,37,1985,2022
+Nigeria,homicide_rate,3,43,2016,2023
+Nigeria,unemployment_rate,35,11,1991,2025
+Norway,gini_index,25,21,1986,2023
+Norway,homicide_rate,33,13,1990,2023
+Norway,unemployment_rate,35,11,1991,2025
+South Africa,gini_index,7,39,1993,2022
+South Africa,homicide_rate,29,17,1994,2022
+South Africa,unemployment_rate,35,11,1991,2025
+Sweden,gini_index,28,18,1981,2023
+Sweden,homicide_rate,34,12,1990,2023
+Sweden,unemployment_rate,35,11,1991,2025
