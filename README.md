@@ -44,7 +44,8 @@ World Development Indicators, World Bank (CC BY 4.0), last updated 12/16/2026.
 ## Tools
 R, RStudio, dplyr, tidyr, readr, stringr, readxl, ggplot2
 
-
+## Licence
+Code: MIT. Data: World Bank, CC BY 4.0.
 
 
 
